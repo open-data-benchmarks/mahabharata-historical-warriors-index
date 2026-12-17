@@ -1,0 +1,98 @@
+{
+  "repo": "mahabharata-historical-warriors-index",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "mahabharata_200_warriors.parquet",
+      "rows": 135,
+      "bytes": 49701,
+      "columns": [
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Role/Title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Dynasty/Kingdom",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Parents (Father, Mother)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Allegiance",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Primary Weapon(s)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Special Skills/Boons",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Notable Contributions/Events",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Death or Fate",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Physical Traits/Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 135
+    }
+  ]
+}
